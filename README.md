@@ -14,10 +14,10 @@ I work in IT operations and build tools for authorised penetration testing. Off 
 **Aiszx and Aiszxen work in tandem.** Aiszx surveys the target and never exploits. Aiszxen takes it further, with offensive steps that wait for your approval.
 
 <p align="center">
-  <a href="https://github.com/Hyaczin/Aiszx"><img src="assets/card-aiszx.svg" width="410" alt="Aiszx: recon and enumeration that never exploits. Python."></a>
-  <a href="https://github.com/Hyaczin/Aiszxen"><img src="assets/card-aiszxen.svg" width="410" alt="Aiszxen: adds bounded offensive assessment that needs your approval. Python."></a>
-  <a href="https://github.com/Hyaczin/pentest-vps-template"><img src="assets/card-pentest-vps-template.svg" width="410" alt="pentest-vps-template: turns a plain Debian 13 VPS into a hardened pentest workstation. Ansible."></a>
-  <a href="https://github.com/Hyaczin/vendra"><img src="assets/card-vendra.svg" width="410" alt="Vendra: demo marketplace with the OWASP Top 10 built into real shop features. JavaScript."></a>
+  <a href="https://github.com/Hyaczin/Aiszx"><img src="assets/card-aiszx.svg" width="49%" alt="Aiszx: recon and enumeration that never exploits. Python."></a>
+  <a href="https://github.com/Hyaczin/Aiszxen"><img src="assets/card-aiszxen.svg" width="49%" alt="Aiszxen: adds bounded offensive assessment that needs your approval. Python."></a>
+  <a href="https://github.com/Hyaczin/pentest-vps-template"><img src="assets/card-pentest-vps-template.svg" width="49%" alt="pentest-vps-template: turns a plain Debian 13 VPS into a hardened pentest workstation. Ansible."></a>
+  <a href="https://github.com/Hyaczin/vendra"><img src="assets/card-vendra.svg" width="49%" alt="Vendra: demo marketplace with the OWASP Top 10 built into real shop features. JavaScript."></a>
 </p>
 
 Vendra runs in your browser: [try the live demo](https://vendra.hyaczin.com). More on my site: [AttackTrace](https://hyaczin.com/projects/attacktrace), [engram](https://hyaczin.com/projects/engram) and [my homelab as code](https://hyaczin.com/projects/internalhost).
