@@ -30,11 +30,15 @@ Vendra runs in your browser: [try the live demo](https://vendra.hyaczin.com). Mo
 
 ## Certifications
 
-| Offensive security | Microsoft Azure |
-| --- | --- |
-| Certified Penetration Testing Specialist (CPTS), Hack The Box | Azure Solutions Architect Expert (AZ-305) |
-| Certified Professional Penetration Tester (eCPPT), INE | Azure Administrator Associate (AZ-104) |
-| | Azure Fundamentals (AZ-900) |
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="20%"><img src="assets/certs/cpts.png" width="110" alt="Hack The Box CPTS badge"><br><b>CPTS</b><br><sub>Certified Penetration Testing Specialist<br>Hack The Box</sub></td>
+    <td align="center" valign="top" width="20%"><img src="assets/certs/ecppt.svg" width="83" alt="INE Security eCPPT badge"><br><b>eCPPT</b><br><sub>Certified Professional Penetration Tester<br>INE Security</sub></td>
+    <td align="center" valign="top" width="20%"><img src="assets/certs/microsoft-expert.svg" width="110" alt="Microsoft AZ-305 badge"><br><b>AZ-305</b><br><sub>Azure Solutions Architect Expert<br>Microsoft</sub></td>
+    <td align="center" valign="top" width="20%"><img src="assets/certs/microsoft-associate.svg" width="110" alt="Microsoft AZ-104 badge"><br><b>AZ-104</b><br><sub>Azure Administrator Associate<br>Microsoft</sub></td>
+    <td align="center" valign="top" width="20%"><img src="assets/certs/microsoft-fundamentals.svg" width="110" alt="Microsoft AZ-900 badge"><br><b>AZ-900</b><br><sub>Azure Fundamentals<br>Microsoft</sub></td>
+  </tr>
+</table>
 
 ## Toolbox
 
