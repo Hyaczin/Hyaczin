@@ -1,4 +1,4 @@
-<a href="https://hyaczin.com"><img src="assets/banner.svg" width="100%" alt="Hyaczin. Penetration testing and offensive security, backed by cloud and infrastructure engineering."></a>
+<a href="https://hyaczin.com"><img src="assets/banner.svg" width="100%" alt="Hyaczin. Penetration testing and offensive security, backed by cloud and infrastructure engineering. Banner art: Albedo from Overlord."></a>
 
 <p align="center">
   <a href="https://hyaczin.com"><b>Website</b></a> ·
