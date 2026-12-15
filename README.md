@@ -7,8 +7,6 @@
   <a href="mailto:noor@hyaczin.com">Email</a>
 </p>
 
-I work in IT operations and build tools for authorised penetration testing. Off the clock, I run a homelab and watch anime, Overlord above all.
-
 ## Projects
 
 **Aiszx and Aiszxen work in tandem.** Aiszx surveys the target and never exploits. Aiszxen takes it further, with offensive steps that wait for your approval.
@@ -22,12 +20,6 @@ I work in IT operations and build tools for authorised penetration testing. Off 
 
 Vendra runs in your browser: [try the live demo](https://vendra.hyaczin.com). More on my site: [AttackTrace](https://hyaczin.com/projects/attacktrace), [engram](https://hyaczin.com/projects/engram) and [my homelab as code](https://hyaczin.com/projects/internalhost).
 
-## How Aiszx and Aiszxen work
-
-- **Scope first.** Every command is checked against the authorised scope right before it runs.
-- **Evidence or it isn't a finding.** An open port alone never counts.
-- **A human decides.** Nothing intrusive runs without explicit approval.
-
 ## Certifications
 
 <table align="center">
@@ -39,9 +31,3 @@ Vendra runs in your browser: [try the live demo](https://vendra.hyaczin.com). Mo
     <td align="center" valign="top" width="20%"><img src="assets/certs/microsoft-fundamentals.svg" width="110" alt="Microsoft AZ-900 badge"><br><b>AZ-900</b><br><sub>Azure Fundamentals<br>Microsoft</sub></td>
   </tr>
 </table>
-
-## Toolbox
-
-- **Security:** Nmap, Burp Suite, BloodHound, Metasploit, ligolo-ng
-- **Code:** Python, Bash, JavaScript, TypeScript
-- **Infrastructure:** Ansible, Proxmox, Debian, Microsoft Azure, GitHub Actions
